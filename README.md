@@ -1,6 +1,8 @@
 
 # IIC2115 - Programación como Herramienta para la Ingeniería
 
+¡Hola! Bienvenido/a al repositorio del curso IIC2115.
+
 ## Video y tutoriales
 
 1. [Tutorial CMD](https://www.youtube.com/watch?v=qgFmMU6Pukc) 
